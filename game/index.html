@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Menara — The Dusk Cartographer's Maze</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #120a24;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #f3e2bb;
+  }
+  h1 {
+    font-size: 20px;
+    letter-spacing: 4px;
+    margin: 14px 0 4px;
+    font-weight: 700;
+  }
+  p.tagline {
+    margin: 0 0 12px;
+    color: #cbb287;
+    font-style: italic;
+    font-size: 15px;
+  }
+  canvas {
+    width: min(1280px, 98vw);
+    height: auto;
+    border: 2px solid #f2b544;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+    background: #171126;
+    cursor: pointer;
+  }
+  p.controls {
+    margin: 12px 0 16px;
+    color: #cbb287;
+    font-size: 14.5px;
+  }
+  p.controls b { color: #f3e2bb; }
+  body.shot h1, body.shot p { display: none; }
+  body.shot canvas { width: 1280px; border: none; border-radius: 0; box-shadow: none; }
+</style>
+</head>
+<body>
+<h1>SENJA MENARA</h1>
+<p class="tagline">Five floors of maze, one lantern, and a map that fills only where you have walked.</p>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="controls"><b>WASD / arrows</b> walk · <b>Shift</b> sprint · <b>click a tile</b> to pathfind · <b>R</b> restart floor · grab the brass key, open the stair, beat the clock</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
